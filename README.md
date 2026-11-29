@@ -353,6 +353,7 @@
 | [0022-generate-parentheses](https://github.com/mrityunjayyadav2076-beep/LeetcodeSolution-/tree/main/0022-generate-parentheses/) | Medium |
 | [0030-substring-with-concatenation-of-all-words](https://github.com/mrityunjayyadav2076-beep/LeetcodeSolution-/tree/main/0030-substring-with-concatenation-of-all-words/) | Hard |
 | [0032-longest-valid-parentheses](https://github.com/mrityunjayyadav2076-beep/LeetcodeSolution-/tree/main/0032-longest-valid-parentheses/) | Hard |
+| [0038-count-and-say](https://github.com/mrityunjayyadav2076-beep/LeetcodeSolution-/tree/main/0038-count-and-say/) | Medium |
 | [0049-group-anagrams](https://github.com/mrityunjayyadav2076-beep/LeetcodeSolution-/tree/main/0049-group-anagrams/) | Medium |
 | [0058-length-of-last-word](https://github.com/mrityunjayyadav2076-beep/LeetcodeSolution-/tree/main/0058-length-of-last-word/) | Easy |
 | [0067-add-binary](https://github.com/mrityunjayyadav2076-beep/LeetcodeSolution-/tree/main/0067-add-binary/) | Easy |
