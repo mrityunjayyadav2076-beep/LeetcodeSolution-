@@ -59,6 +59,7 @@
 | [0485-max-consecutive-ones](https://github.com/mrityunjayyadav2076-beep/LeetcodeSolution-/tree/main/0485-max-consecutive-ones/) | Easy |
 | [0493-reverse-pairs](https://github.com/mrityunjayyadav2076-beep/LeetcodeSolution-/tree/main/0493-reverse-pairs/) | Hard |
 | [0560-subarray-sum-equals-k](https://github.com/mrityunjayyadav2076-beep/LeetcodeSolution-/tree/main/0560-subarray-sum-equals-k/) | Medium |
+| [0704-binary-search](https://github.com/mrityunjayyadav2076-beep/LeetcodeSolution-/tree/main/0704-binary-search/) | Easy |
 | [0739-daily-temperatures](https://github.com/mrityunjayyadav2076-beep/LeetcodeSolution-/tree/main/0739-daily-temperatures/) | Medium |
 | [0877-stone-game](https://github.com/mrityunjayyadav2076-beep/LeetcodeSolution-/tree/main/0877-stone-game/) | Medium |
 | [0994-rotting-oranges](https://github.com/mrityunjayyadav2076-beep/LeetcodeSolution-/tree/main/0994-rotting-oranges/) | Medium |
@@ -135,6 +136,7 @@
 | [0475-heaters](https://github.com/mrityunjayyadav2076-beep/LeetcodeSolution-/tree/main/0475-heaters/) | Medium |
 | [0483-smallest-good-base](https://github.com/mrityunjayyadav2076-beep/LeetcodeSolution-/tree/main/0483-smallest-good-base/) | Hard |
 | [0493-reverse-pairs](https://github.com/mrityunjayyadav2076-beep/LeetcodeSolution-/tree/main/0493-reverse-pairs/) | Hard |
+| [0704-binary-search](https://github.com/mrityunjayyadav2076-beep/LeetcodeSolution-/tree/main/0704-binary-search/) | Easy |
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
