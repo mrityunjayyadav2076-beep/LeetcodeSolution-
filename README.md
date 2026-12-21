@@ -117,6 +117,7 @@
 | [0283-move-zeroes](https://github.com/mrityunjayyadav2076-beep/LeetcodeSolution-/tree/main/0283-move-zeroes/) | Easy |
 | [0295-find-median-from-data-stream](https://github.com/mrityunjayyadav2076-beep/LeetcodeSolution-/tree/main/0295-find-median-from-data-stream/) | Hard |
 | [0350-intersection-of-two-arrays-ii](https://github.com/mrityunjayyadav2076-beep/LeetcodeSolution-/tree/main/0350-intersection-of-two-arrays-ii/) | Easy |
+| [0392-is-subsequence](https://github.com/mrityunjayyadav2076-beep/LeetcodeSolution-/tree/main/0392-is-subsequence/) | Easy |
 | [0475-heaters](https://github.com/mrityunjayyadav2076-beep/LeetcodeSolution-/tree/main/0475-heaters/) | Medium |
 | [0763-partition-labels](https://github.com/mrityunjayyadav2076-beep/LeetcodeSolution-/tree/main/0763-partition-labels/) | Medium |
 | [2396-strictly-palindromic-number](https://github.com/mrityunjayyadav2076-beep/LeetcodeSolution-/tree/main/2396-strictly-palindromic-number/) | Medium |
@@ -245,6 +246,7 @@
 | [0198-house-robber](https://github.com/mrityunjayyadav2076-beep/LeetcodeSolution-/tree/main/0198-house-robber/) | Medium |
 | [0279-perfect-squares](https://github.com/mrityunjayyadav2076-beep/LeetcodeSolution-/tree/main/0279-perfect-squares/) | Medium |
 | [0322-coin-change](https://github.com/mrityunjayyadav2076-beep/LeetcodeSolution-/tree/main/0322-coin-change/) | Medium |
+| [0392-is-subsequence](https://github.com/mrityunjayyadav2076-beep/LeetcodeSolution-/tree/main/0392-is-subsequence/) | Easy |
 | [0410-split-array-largest-sum](https://github.com/mrityunjayyadav2076-beep/LeetcodeSolution-/tree/main/0410-split-array-largest-sum/) | Hard |
 | [0416-partition-equal-subset-sum](https://github.com/mrityunjayyadav2076-beep/LeetcodeSolution-/tree/main/0416-partition-equal-subset-sum/) | Medium |
 | [0877-stone-game](https://github.com/mrityunjayyadav2076-beep/LeetcodeSolution-/tree/main/0877-stone-game/) | Medium |
@@ -371,6 +373,7 @@
 | [0168-excel-sheet-column-title](https://github.com/mrityunjayyadav2076-beep/LeetcodeSolution-/tree/main/0168-excel-sheet-column-title/) | Easy |
 | [0208-implement-trie-prefix-tree](https://github.com/mrityunjayyadav2076-beep/LeetcodeSolution-/tree/main/0208-implement-trie-prefix-tree/) | Medium |
 | [0257-binary-tree-paths](https://github.com/mrityunjayyadav2076-beep/LeetcodeSolution-/tree/main/0257-binary-tree-paths/) | Easy |
+| [0392-is-subsequence](https://github.com/mrityunjayyadav2076-beep/LeetcodeSolution-/tree/main/0392-is-subsequence/) | Easy |
 | [0394-decode-string](https://github.com/mrityunjayyadav2076-beep/LeetcodeSolution-/tree/main/0394-decode-string/) | Medium |
 | [0438-find-all-anagrams-in-a-string](https://github.com/mrityunjayyadav2076-beep/LeetcodeSolution-/tree/main/0438-find-all-anagrams-in-a-string/) | Medium |
 | [0763-partition-labels](https://github.com/mrityunjayyadav2076-beep/LeetcodeSolution-/tree/main/0763-partition-labels/) | Medium |
